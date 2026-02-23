@@ -1,0 +1,22 @@
+lib.contentElement.stdWrap.outerWrap.cObject = CASE
+lib.contentElement.stdWrap.outerWrap.cObject {
+    key.field = tx_bjkresponsive_minbreakpoint
+
+    default = TEXT
+    default.value = |
+
+    sm = TEXT
+    sm.value = <div class="d-none d-sm-block">|</div>
+
+    md = TEXT
+    md.value = <div class="d-none d-md-block">|</div>
+
+    lg = TEXT
+    lg.value = <div class="d-none d-lg-block">|</div>
+
+    xl = TEXT
+    xl.value = <div class="d-none d-xl-block">|</div>
+
+    xxl = TEXT
+    xxl.value = <div class="d-none d-xxl-block">|</div>
+}

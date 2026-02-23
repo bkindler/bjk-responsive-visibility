@@ -1,0 +1,26 @@
+{
+    "name": "bkindler/bjk-responsive-visibility",
+    "type": "typo3-cms-extension",
+    "description": "Adds a minimum viewport breakpoint selector to all content elements. Elements are hidden below the chosen breakpoint using Bootstrap CSS utility classes.",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Björn Kindler",
+            "email": "info@kindler-webservices.de"
+        }
+    ],
+    "require": {
+        "typo3/cms-core": "^11.5 || ^12.4 || ^13.0 || ^14.0",
+        "bk2k/bootstrap-package": "^14.0 || ^15.0 || ^16.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "BKindler\\BjkResponsiveVisibility\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "bjk_responsive_visibility"
+        }
+    }
+}

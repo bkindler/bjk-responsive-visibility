@@ -1,0 +1,4 @@
+name: bkindler/bjk-responsive-visibility
+label: 'Responsive Visibility'
+dependencies:
+  - bootstrap-package/content-elements

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fr" datatype="plaintext" original="messages" date="2026-02-23T00:00:00Z" product-name="bjk_responsive_visibility">
+        <header/>
+        <body>
+            <trans-unit id="extension.title" resname="extension.title">
+                <source>Responsive Visibility</source>
+                <target>Visibilité responsive</target>
+            </trans-unit>
+            <trans-unit id="extension.description" resname="extension.description">
+                <source>Adds a minimum viewport breakpoint selector to all content elements.</source>
+                <target>Ajoute un sélecteur de point de rupture minimum du viewport à tous les éléments de contenu.</target>
+            </trans-unit>
+            <trans-unit id="field.minbreakpoint" resname="field.minbreakpoint">
+                <source>Minimum Viewport</source>
+                <target>Viewport minimum</target>
+            </trans-unit>
+            <trans-unit id="field.minbreakpoint.always" resname="field.minbreakpoint.always">
+                <source>Always visible</source>
+                <target>Toujours visible</target>
+            </trans-unit>
+            <trans-unit id="field.minbreakpoint.sm" resname="field.minbreakpoint.sm">
+                <source>From SM (≥ 576px)</source>
+                <target>À partir de SM (≥ 576px)</target>
+            </trans-unit>
+            <trans-unit id="field.minbreakpoint.md" resname="field.minbreakpoint.md">
+                <source>From MD (≥ 768px)</source>
+                <target>À partir de MD (≥ 768px)</target>
+            </trans-unit>
+            <trans-unit id="field.minbreakpoint.lg" resname="field.minbreakpoint.lg">
+                <source>From LG (≥ 992px)</source>
+                <target>À partir de LG (≥ 992px)</target>
+            </trans-unit>
+            <trans-unit id="field.minbreakpoint.xl" resname="field.minbreakpoint.xl">
+                <source>From XL (≥ 1200px)</source>
+                <target>À partir de XL (≥ 1200px)</target>
+            </trans-unit>
+            <trans-unit id="field.minbreakpoint.xxl" resname="field.minbreakpoint.xxl">
+                <source>From XXL (≥ 1400px)</source>
+                <target>À partir de XXL (≥ 1400px)</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
